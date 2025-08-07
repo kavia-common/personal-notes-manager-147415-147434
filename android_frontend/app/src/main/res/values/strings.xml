@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">android_frontend</string>
+    <string name="notes">Notes</string>
+    <string name="categories">Categories</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="create_note">Create Note</string>
+    <string name="add_note">Add note</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="title">Title</string>
+    <string name="content">Content</string>
+    <string name="search_notes">Search notes...</string>
+    <string name="uncategorized">Uncategorized</string>
+    <string name="category">Category</string>
+    <string name="edit">Edit</string>
+    <string name="cancel">Cancel</string>
+    <string name="no_notes">No notes found.</string>
+</resources>

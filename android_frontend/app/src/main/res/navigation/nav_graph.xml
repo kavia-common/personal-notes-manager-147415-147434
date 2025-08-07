@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Navigation graph: list, edit, category screens -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/NoteListFragment">
+
+    <fragment
+        android:id="@+id/NoteListFragment"
+        android:name="com.example.androidfrontend.ui.NoteListFragment"
+        android:label="@string/notes"
+        tools:layout="@layout/fragment_note_list">
+        <action
+            android:id="@+id/action_NoteList_to_EditNote"
+            app:destination="@id/NoteEditFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/NoteEditFragment"
+        android:name="com.example.androidfrontend.ui.NoteEditFragment"
+        android:label="@string/edit_note"
+        tools:layout="@layout/fragment_note_edit">
+        <argument
+            android:name="noteId"
+            app:argType="long"
+            android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/CategoriesFragment"
+        android:name="com.example.androidfrontend.ui.CategoriesFragment"
+        android:label="@string/categories"
+        tools:layout="@layout/fragment_categories"/>
+</navigation>
